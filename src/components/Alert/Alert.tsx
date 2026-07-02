@@ -22,7 +22,7 @@ export interface AlertProps extends Omit<HTMLAttributes<HTMLDivElement>, "title"
 
 const cx = (...p: Array<string | false | undefined>) => p.filter(Boolean).join(" ");
 const defaultIcon: Record<AlertType, IconName> = {
-  default: "info", success: "check-circle", error: "close-circle" as IconName, warning: "info",
+  default: "info", success: "check-circle", error: "close-circle", warning: "info",
 };
 
 /** UI Astra Alert ("Info Alert"). Notification banner with icon, text, and optional actions. */
