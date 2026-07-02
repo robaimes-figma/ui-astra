@@ -20,8 +20,6 @@ const sharp = instance.getBoolean("Sharp");
 const pill = instance.getBoolean("Pill");
 const hasLeft = instance.getBoolean("Left icon");
 const hasRight = instance.getBoolean("right icon");
-const leftIcon = instance.findInstance("Left icon Instance");
-const rightIcon = instance.findInstance("Right icon Instance");
 
 export default {
   example: figma.code`
@@ -30,12 +28,12 @@ export default {
       size={${size}}
       disabled={${disabled}}
       sharp={${sharp}}
-      pill={${pill}}${hasLeft ? figma.code` leftIcon={${leftIcon.executeTemplate().example}}` : ""}${hasRight ? figma.code` rightIcon={${rightIcon.executeTemplate().example}}` : ""}
+      pill={${pill}}${hasLeft ? figma.code` leftIcon={<Icon name="profile-circle" />}` : ""}${hasRight ? figma.code` rightIcon={<Icon name="arrow-right" />}` : ""}
     >
       ${text}
     </Button>
   `,
-  imports: ['import { Button } from "@uiastra/react"'],
+  imports: ['import { Button, Icon } from "@uiastra/react"'],
   id: "button",
   metadata: { nestable: true },
 };

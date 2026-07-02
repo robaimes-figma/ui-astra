@@ -11,20 +11,18 @@ const outline = instance.getBoolean("Outline");
 const pill = instance.getBoolean("Pill");
 const hasLeft = instance.getBoolean("show left icon");
 const hasRight = instance.getBoolean("show right icon");
-const leftIcon = instance.findInstance("left icon");
-const rightIcon = instance.findInstance("right icon");
 
 export default {
   example: figma.code`
     <Tag
       size={${size}}
       outline={${outline}}
-      pill={${pill}}${hasLeft ? figma.code` leftIcon={${leftIcon.executeTemplate().example}}` : ""}${hasRight ? figma.code` rightIcon={${rightIcon.executeTemplate().example}}` : ""}
+      pill={${pill}}${hasLeft ? figma.code` leftIcon={<Icon name="profile-circle" />}` : ""}${hasRight ? figma.code` rightIcon={<Icon name="close" />}` : ""}
     >
       ${label}
     </Tag>
   `,
-  imports: ['import { Tag } from "@uiastra/react"'],
+  imports: ['import { Tag, Icon } from "@uiastra/react"'],
   id: "tag",
   metadata: { nestable: true },
 };

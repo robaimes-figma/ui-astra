@@ -16,7 +16,6 @@ const shape = pill ? "pill" : square ? "square" : underline ? "underline" : "def
 const hint = instance.getString("Hint");
 const showHint = instance.getBoolean("Show Hint");
 const hasLeft = instance.getBoolean("Left icon");
-const leftIcon = instance.findInstance("Left icon value");
 
 export default {
   example: figma.code`
@@ -25,9 +24,9 @@ export default {
       shape={${shape}}
       outline={${outline}}
       error={${error}}
-      disabled={${disabled}}${hasLeft ? figma.code` leftIcon={${leftIcon.executeTemplate().example}}` : ""}${showHint ? figma.code` hint={${hint}}` : ""}
+      disabled={${disabled}}${hasLeft ? figma.code` leftIcon={<Icon name="search" />}` : ""}${showHint ? figma.code` hint={${hint}}` : ""}
     />
   `,
-  imports: ['import { Dropdown } from "@uiastra/react"'],
+  imports: ['import { Dropdown, Icon } from "@uiastra/react"'],
   id: "dropdown",
 };

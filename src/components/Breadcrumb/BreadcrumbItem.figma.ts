@@ -15,8 +15,6 @@ const placement = instance.getEnum("Icon placement", {
   "Icon only": "icon-only",
 });
 const state = instance.getEnum("State", { Default: "default", Hover: "hover", Disable: "disable" });
-const leftIcon = instance.findInstance("Left icon");
-const rightIcon = instance.findInstance("Right icon");
 const showLeft = placement === "left" || placement === "both" || placement === "icon-only";
 const showRight = placement === "right" || placement === "both";
 
@@ -25,12 +23,12 @@ export default {
     <BreadcrumbItem
       link={${link}}
       iconPlacement={${placement}}
-      state={${state}}${showLeft ? figma.code` leftIcon={${leftIcon.executeTemplate().example}}` : ""}${showRight ? figma.code` rightIcon={${rightIcon.executeTemplate().example}}` : ""}
+      state={${state}}${showLeft ? figma.code` leftIcon={<Icon name="profile-circle" />}` : ""}${showRight ? figma.code` rightIcon={<Icon name="chevron-right" />}` : ""}
     >
       ${label}
     </BreadcrumbItem>
   `,
-  imports: ['import { BreadcrumbItem } from "@uiastra/react"'],
+  imports: ['import { BreadcrumbItem, Icon } from "@uiastra/react"'],
   id: "breadcrumb-item",
   metadata: { nestable: true },
 };

@@ -14,8 +14,6 @@ const hint = instance.getString("Hint");
 const showHint = instance.getBoolean("Show Hint");
 const hasLeft = instance.getBoolean("Left icon");
 const hasRight = instance.getBoolean("Right icon");
-const leftIcon = instance.findInstance("Left icon value");
-const rightIcon = instance.findInstance("Right icon value");
 
 export default {
   example: figma.code`
@@ -24,9 +22,9 @@ export default {
       shape={${shape}}
       outline={${outline}}
       error={${error}}
-      disabled={${disabled}}${hasLeft ? figma.code` leftIcon={${leftIcon.executeTemplate().example}}` : ""}${hasRight ? figma.code` rightIcon={${rightIcon.executeTemplate().example}}` : ""}${showHint ? figma.code` hint={${hint}}` : ""}
+      disabled={${disabled}}${hasLeft ? figma.code` leftIcon={<Icon name="search" />}` : ""}${hasRight ? figma.code` rightIcon={<Icon name="close" />}` : ""}${showHint ? figma.code` hint={${hint}}` : ""}
     />
   `,
-  imports: ['import { Input } from "@uiastra/react"'],
+  imports: ['import { Input, Icon } from "@uiastra/react"'],
   id: "input",
 };

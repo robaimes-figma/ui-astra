@@ -11,7 +11,6 @@ const open = instance.getBoolean("Active");
 const outline = instance.getBoolean("Outline");
 const size = instance.getEnum("Size", { sm: "sm", md: "md", xl: "xl" });
 const disabled = instance.getEnum("State", { Disable: true, Default: false, Hover: false, Focus: false });
-const icon = instance.findInstance("Icon");
 
 export default {
   example: figma.code`
@@ -21,11 +20,11 @@ export default {
       outline={${outline}}
       size={${size}}
       disabled={${disabled}}
-      icon={${icon.executeTemplate().example}}
+      icon={<Icon name="profile-circle" />}
     >
       ${description}
     </Accordion>
   `,
-  imports: ['import { Accordion } from "@uiastra/react"'],
+  imports: ['import { Accordion, Icon } from "@uiastra/react"'],
   id: "accordion",
 };

@@ -16,7 +16,6 @@ const variant = instance.getEnum("Type", {
 const disabled = instance.getEnum("State", { Disable: true, Default: false, Hover: false, Focused: false });
 const sharp = instance.getBoolean("Sharp");
 const pill = instance.getBoolean("Pill");
-const icon = instance.findInstance("Icon Instance");
 
 export default {
   example: figma.code`
@@ -27,10 +26,10 @@ export default {
       disabled={${disabled}}
       sharp={${sharp}}
       pill={${pill}}
-      icon={${icon.executeTemplate().example}}
+      icon={<Icon name="profile-circle" />}
     />
   `,
-  imports: ['import { IconButton } from "@uiastra/react"'],
+  imports: ['import { IconButton, Icon } from "@uiastra/react"'],
   id: "icon-button",
   metadata: { nestable: true },
 };
