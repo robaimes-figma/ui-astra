@@ -1,4 +1,4 @@
-// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=3935-455
+// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=4136-69003
 // source=src/components/IconButton/IconButton.tsx
 // component=IconButton
 import figma from "figma";
@@ -13,10 +13,10 @@ const variant = instance.getEnum("Type", {
   Ghost: "ghost",
   Danger: "danger",
 });
-const disabled = instance.getEnum("Status", { Default: false, Disable: true });
+const disabled = instance.getEnum("State", { Disable: true, Default: false, Hover: false, Focused: false });
 const sharp = instance.getBoolean("Sharp");
 const pill = instance.getBoolean("Pill");
-const icon = instance.findInstance("Icon");
+const icon = instance.findInstance("Icon Instance");
 
 export default {
   example: figma.code`

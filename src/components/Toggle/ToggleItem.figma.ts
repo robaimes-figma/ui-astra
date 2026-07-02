@@ -1,22 +1,25 @@
-// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=2132-28088
+// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=1832-104701
 // source=src/components/Toggle/Toggle.tsx
 // component=ToggleItem
 import figma from "figma";
 
 const instance = figma.selectedInstance;
 
-const label = instance.getString("Text");
-const hint = instance.getString("Subtitle text");
-const showHint = instance.getBoolean("Subtitle");
-const checked = instance.getEnum("Value", { on: true, off: false });
-const size = instance.getEnum("Size", { Sm: "sm", Md: "md", Lg: "xl" });
-const disabled = instance.getEnum("State", { Disable: true, Default: false, Hover: false, Focus: false });
+// Note: these Figma property names have trailing spaces.
+const label = instance.getString("Label ");
+const hint = instance.getString("Hint text ");
+const showHint = instance.getBoolean("Hint");
+const checked = instance.getBoolean("On");
+const reverse = instance.getEnum("Right justiffy", { true: true, false: false });
+const size = instance.getEnum("Size", { sm: "sm", md: "md", xl: "xl" });
+const disabled = instance.getEnum("State", { Disable: true, Default: false, Hover: false, Focused: false });
 
 export default {
   example: figma.code`
     <ToggleItem
       label={${label}}
       checked={${checked}}
+      reverse={${reverse}}
       size={${size}}
       disabled={${disabled}}${showHint ? figma.code` hint={${hint}}` : ""}
     />

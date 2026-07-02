@@ -4,3 +4,7 @@ storybook-static
 *.log
 .DS_Store
 .vite
+
+# local secrets
+.env
+.env.*

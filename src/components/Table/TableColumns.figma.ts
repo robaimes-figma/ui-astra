@@ -1,4 +1,4 @@
-// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=4376-12453
+// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=1484-17883
 // source=src/components/Table/Table.tsx
 // component=Table
 import figma from "figma";

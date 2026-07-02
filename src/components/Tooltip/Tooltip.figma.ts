@@ -1,11 +1,11 @@
-// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=2523-22455
+// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=2532-61353
 // source=src/components/Tooltip/Tooltip.tsx
 // component=Tooltip
 import figma from "figma";
 
 const instance = figma.selectedInstance;
 
-const placement = instance.getEnum("Type", { Top: "up", Bottom: "down", Right: "right", Left: "left" });
+const placement = instance.getEnum("Type", { Up: "up", Down: "down", Right: "right", Left: "left" });
 
 export default {
   example: figma.code`

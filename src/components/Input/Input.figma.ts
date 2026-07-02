@@ -1,18 +1,15 @@
-// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=3187-6
+// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=6898-12804
 // source=src/components/Input/Input.tsx
 // component=Input
 import figma from "figma";
 
 const instance = figma.selectedInstance;
 
-const size = instance.getEnum("Size", { Sm: "sm", Md: "md", XL: "lg" });
+const size = instance.getEnum("Size", { Sm: "sm", Md: "md", Lg: "lg" });
+const shape = instance.getEnum("Style", { Default: "default", Underline: "underline", Sharp: "sharp", Pill: "pill" });
 const outline = instance.getEnum("Outline", { On: true, Off: false });
-const error = instance.getEnum("State", { Error: true, Default: false, Hover: false, Focus: false, Disable: false });
-const disabled = instance.getEnum("State", { Disable: true, Default: false, Hover: false, Focus: false, Error: false });
-const underline = instance.getEnum("Underline", { On: true, Off: false });
-const square = instance.getEnum("Square", { On: true, Off: false });
-const pill = instance.getEnum("Pill", { On: true, Off: false });
-const shape = pill ? "pill" : square ? "sharp" : underline ? "underline" : "default";
+const error = instance.getEnum("State", { Error: true, Default: false, Hover: false, Disable: false, Selected: false });
+const disabled = instance.getEnum("State", { Disable: true, Default: false, Hover: false, Error: false, Selected: false });
 const hint = instance.getString("Hint");
 const showHint = instance.getBoolean("Show Hint");
 const hasLeft = instance.getBoolean("Left icon");

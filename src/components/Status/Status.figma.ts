@@ -1,21 +1,21 @@
-// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=2520-22080
+// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=1865-56197
 // source=src/components/Status/Status.tsx
 // component=Status
 import figma from "figma";
 
 const instance = figma.selectedInstance;
 
-const label = instance.getString("Text");
-const showLabel = instance.getBoolean("Indicator");
-const state = instance.getEnum("Color", {
-  Green: "online",
-  Gray: "offline",
-  Yellow: "away",
-  Red: "dnd",
-  Blue: "verified",
+const label = instance.getString("Status Label");
+const showLabel = instance.getBoolean("Label");
+const state = instance.getEnum("State", {
+  Online: "online",
+  Offline: "offline",
+  Away: "away",
+  "Do not disturb": "dnd",
+  Verified: "verified",
 });
-const size = instance.getEnum("Size", { sm: "sm", md: "md", lg: "md", xl: "xl" });
-const border = instance.getEnum("Type", { Outline: true, Default: false });
+const size = instance.getEnum("Size", { xs: "xs", sm: "sm", md: "md", Xl: "xl" });
+const border = instance.getBoolean("Border");
 
 export default {
   example: figma.code`

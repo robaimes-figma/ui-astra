@@ -1,15 +1,15 @@
-// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=4370-10641
+// url=https://www.figma.com/design/yZYz4peW85l19Cprb7K2CF?node-id=1484-16439
 // source=src/components/Table/Table.tsx
 // component=TableRow
 import figma from "figma";
 
 const instance = figma.selectedInstance;
 
-const hasCheckbox = instance.getBoolean("Checkbox");
+const item = instance.getEnum("Item", { checkbox: true });
 
 export default {
   example: figma.code`
-    <TableRow>${hasCheckbox ? figma.code`
+    <TableRow>${item ? figma.code`
       <TableCell><Checkbox /></TableCell>` : ""}
       <TableCell>Cell content</TableCell>
     </TableRow>
