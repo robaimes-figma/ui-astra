@@ -1,0 +1,6 @@
+/* Rating — UI Astra "Rating" (2525:2846). Stars gap 4; filled Warning, empty outline Disable. */
+.ui-rating { display: inline-flex; align-items: center; gap: 4px; }
+.ui-rating__btn { background: none; border: none; padding: 0; cursor: pointer; display: inline-flex; }
+.ui-rating__star { display: block; }
+.ui-rating-label { display: inline-flex; align-items: center; gap: 8px; font-family: var(--ui-font-family); }
+.ui-rating-label__text { font: 500 14px/22px var(--ui-font-family); color: var(--ui-text-title); }

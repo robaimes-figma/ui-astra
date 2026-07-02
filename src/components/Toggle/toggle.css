@@ -1,0 +1,39 @@
+/* Toggle — UI Astra "Toggle" (1832:104552).
+   Track sm48x24/md64x32/xl80x40, pad 3, radius full.
+   Off: track Surface/Default + thumb Switch-off. On: track Button/Surface + thumb Switch-on. */
+.ui-toggle { display: inline-flex; position: relative; flex-shrink: 0; cursor: pointer; }
+.ui-toggle__input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.ui-toggle__track {
+  display: inline-flex; align-items: center; box-sizing: border-box;
+  padding: 3px; border-radius: 9999px; border: 1.5px solid transparent;
+  background: var(--ui-surface-default);
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+.ui-toggle__thumb {
+  border-radius: 9999px; background: var(--ui-button-switch-off);
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+.ui-toggle--sm .ui-toggle__track { width: 48px; height: 24px; }
+.ui-toggle--md .ui-toggle__track { width: 64px; height: 32px; }
+.ui-toggle--xl .ui-toggle__track { width: 80px; height: 40px; }
+.ui-toggle--sm .ui-toggle__thumb { width: 18px; height: 18px; }
+.ui-toggle--md .ui-toggle__thumb { width: 26px; height: 26px; }
+.ui-toggle--xl .ui-toggle__thumb { width: 34px; height: 34px; }
+
+.ui-toggle__track[data-on="true"] {
+  background: var(--ui-button-surface-default);
+  border-color: var(--ui-button-border-default);
+}
+.ui-toggle__track[data-on="true"] .ui-toggle__thumb { background: var(--ui-button-switch-on); }
+.ui-toggle--sm .ui-toggle__track[data-on="true"] .ui-toggle__thumb { transform: translateX(24px); }
+.ui-toggle--md .ui-toggle__track[data-on="true"] .ui-toggle__thumb { transform: translateX(32px); }
+.ui-toggle--xl .ui-toggle__track[data-on="true"] .ui-toggle__thumb { transform: translateX(40px); }
+
+.ui-toggle--disabled { opacity: 0.5; pointer-events: none; }
+.ui-toggle__input:focus-visible + .ui-toggle__track { box-shadow: var(--ui-focus-ring); outline: none; }
+
+.ui-toggle-item { display: inline-flex; align-items: flex-start; gap: var(--ui-space-8); font-family: var(--ui-font-family); }
+.ui-toggle-item--reverse { flex-direction: row-reverse; justify-content: space-between; width: 100%; }
+.ui-toggle-item__text { display: flex; flex-direction: column; gap: 2px; }
+.ui-toggle-item__label { font: 500 14px/22px var(--ui-font-family); color: var(--ui-text-title); }
+.ui-toggle-item__hint { font: 400 12px/18px var(--ui-font-family); color: var(--ui-text-body); }

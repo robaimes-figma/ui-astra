@@ -1,0 +1,8 @@
+/* Button Groups — UI Astra "button Groups" (4207:49314). Segmented button row. */
+.ui-btn-group { display: inline-flex; }
+.ui-btn-group > * { border-radius: 0; margin-left: -1.5px; }
+.ui-btn-group > *:first-child { margin-left: 0; border-top-left-radius: var(--ui-radius-3xl); border-bottom-left-radius: var(--ui-radius-3xl); }
+.ui-btn-group > *:last-child { border-top-right-radius: var(--ui-radius-3xl); border-bottom-right-radius: var(--ui-radius-3xl); }
+.ui-btn-group > *:hover, .ui-btn-group > *:focus-visible { position: relative; z-index: 1; }
+.ui-btn-group--pill > *:first-child { border-top-left-radius: 9999px; border-bottom-left-radius: 9999px; }
+.ui-btn-group--pill > *:last-child { border-top-right-radius: 9999px; border-bottom-right-radius: 9999px; }

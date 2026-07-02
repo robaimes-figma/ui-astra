@@ -1,0 +1,22 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#F2F4F7"/>
+<g id="Icons - Linear style">
+<path d="M-1456 -824C-1456 -846.091 -1438.09 -864 -1416 -864H2888C2910.09 -864 2928 -846.091 2928 -824V2180C2928 2202.09 2910.09 2220 2888 2220H-1416C-1438.09 2220 -1456 2202.09 -1456 2180V-824Z" fill="white"/>
+<g id="Frame 1171276592">
+<g id="Linear Icons light mode">
+<path d="M-1368 -352C-1368 -369.673 -1353.67 -384 -1336 -384H648C665.673 -384 680 -369.673 680 -352V1860C680 1877.67 665.673 1892 648 1892H-1336C-1353.67 1892 -1368 1877.67 -1368 1860V-352Z" fill="#F9FAFB"/>
+<g id="uiastra/linear/calender">
+<g id="Group ">
+<path id="Vector" d="M15 3H12H9M17 3C19.7614 3 22 5.12665 22 7.75V15.4688C22 19.0759 18.922 22 15.125 22H8.875C5.07804 22 2 19.0759 2 15.4688V7.75C2 5.12665 4.23858 3 7 3" stroke="#4E5964" stroke-width="1.5"/>
+<path id="Vector_2" d="M8 4V2" stroke="#4E5964" stroke-width="1.5" stroke-linecap="round"/>
+<path id="Vector_3" d="M16 4V2" stroke="#4E5964" stroke-width="1.5" stroke-linecap="round"/>
+<rect id="Vector_4" x="7" y="8" width="2" height="2" rx="1" stroke="#4E5964" stroke-width="1.5"/>
+<rect id="Vector_5" x="7" y="15" width="2" height="2" rx="1" stroke="#4E5964" stroke-width="1.5"/>
+<rect id="Vector_6" x="15" y="15" width="2" height="2" rx="1" stroke="#4E5964" stroke-width="1.5"/>
+<rect id="Vector_7" x="15" y="8" width="2" height="2" rx="1" stroke="#4E5964" stroke-width="1.5"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

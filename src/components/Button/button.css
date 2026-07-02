@@ -1,0 +1,123 @@
+/* Button — UI Astra "button base". Specs extracted per-variant from Figma. */
+.ui-btn {
+  --ui-btn-radius: var(--ui-corner-3xl); /* default; size classes override */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ui-space-8);
+  box-sizing: border-box;
+  border: 1.5px solid transparent;
+  border-radius: var(--ui-btn-radius);
+  font-family: var(--ui-font-family);
+  font-weight: var(--ui-font-weight-medium);
+  white-space: nowrap;
+  overflow: hidden;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 120ms ease, border-color 120ms ease,
+    box-shadow 120ms ease, color 120ms ease;
+  appearance: none;
+}
+
+.ui-btn__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.ui-btn--full { width: 100%; }
+
+/* ------------------------------- Sizes ------------------------------- */
+.ui-btn--xs { height: 40px; padding: 8px 20px;  font-size: 12px; line-height: 18px; --ui-btn-radius: var(--ui-corner-3xl); }
+.ui-btn--sm { height: 48px; padding: 12px 20px; font-size: 12px; line-height: 18px; --ui-btn-radius: var(--ui-corner-3xl); }
+.ui-btn--md { height: 56px; padding: 16px 20px; font-size: 14px; line-height: 22px; --ui-btn-radius: var(--ui-corner-3xl); }
+.ui-btn--lg { height: 64px; padding: 20px 24px; font-size: 16px; line-height: 24px; --ui-btn-radius: var(--ui-corner-4xl); }
+.ui-btn--xl { height: 72px; padding: 24px;      font-size: 16px; line-height: 24px; --ui-btn-radius: var(--ui-corner-5xl); }
+
+/* Corner overrides (Figma Sharp / Pill booleans) */
+.ui-btn--sharp { border-radius: 0; }
+.ui-btn--pill  { border-radius: var(--ui-corner-full); }
+
+/* ------------------------------- Types ------------------------------- */
+/* Primary */
+.ui-btn--primary {
+  background: var(--ui-button-surface-default);
+  border-color: var(--ui-button-border-default);
+  color: var(--ui-text-on-solid);
+}
+.ui-btn--primary:hover,
+.ui-btn--primary[data-state="hover"] { background: var(--ui-button-surface-hover); }
+
+/* Secondary */
+.ui-btn--secondary {
+  background: var(--ui-surface-default);
+  border-color: var(--ui-border-default);
+  color: var(--ui-text-body);
+}
+.ui-btn--secondary:hover,
+.ui-btn--secondary[data-state="hover"] {
+  background: var(--ui-surface-hover);
+  border-color: var(--ui-border-hover);
+}
+
+/* Tertiary (outline) */
+.ui-btn--tertiary {
+  background: transparent;
+  border-color: var(--ui-border-default);
+  color: var(--ui-text-body);
+}
+.ui-btn--tertiary:hover,
+.ui-btn--tertiary[data-state="hover"] {
+  background: var(--ui-surface-default);
+  border-color: var(--ui-border-hover);
+}
+
+/* Ghost */
+.ui-btn--ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--ui-text-body);
+}
+.ui-btn--ghost:hover,
+.ui-btn--ghost[data-state="hover"] { background: var(--ui-surface-default); }
+
+/* Danger */
+.ui-btn--danger {
+  background: var(--ui-error-surface-default);
+  border-color: var(--ui-error-border-default);
+  color: var(--ui-color-white);
+}
+.ui-btn--danger:hover,
+.ui-btn--danger[data-state="hover"] {
+  background: var(--ui-error-surface-strong);
+  border-color: var(--ui-error-border-hover);
+}
+
+/* Link */
+.ui-btn--link {
+  background: transparent;
+  border-color: transparent;
+  color: var(--ui-text-body);
+  text-decoration: underline;
+  text-underline-position: from-font;
+}
+.ui-btn--link:hover,
+.ui-btn--link[data-state="hover"] { color: var(--ui-text-title); }
+
+/* ------------------------------ States ------------------------------- */
+.ui-btn:focus-visible,
+.ui-btn[data-state="focused"] {
+  outline: none;
+  box-shadow: var(--ui-focus-ring);
+}
+
+.ui-btn:disabled,
+.ui-btn[data-state="disable"],
+.ui-btn[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}

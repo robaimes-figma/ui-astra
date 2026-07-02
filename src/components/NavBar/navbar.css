@@ -1,0 +1,13 @@
+/* Nav-bar — UI Astra "Nav-bar" (2532:65359). */
+.ui-navbar {
+  display: flex; align-items: center; gap: 16px; box-sizing: border-box;
+  padding: 12px 24px; background: var(--ui-surface-negative);
+  border-bottom: 1px solid var(--ui-border-default);
+  font-family: var(--ui-font-family);
+}
+.ui-navbar--rounded { border: 1px solid var(--ui-border-default); border-radius: var(--ui-radius-3xl); margin: 12px; }
+.ui-navbar__brand { display: flex; align-items: center; gap: 8px; font: 700 18px/28px var(--ui-font-family); color: var(--ui-text-title); }
+.ui-navbar__items { display: flex; align-items: center; gap: 4px; flex: 1; }
+.ui-navbar__actions { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.ui-navbar--mobile { padding: 12px 16px; }
+.ui-navbar--mobile .ui-navbar__items { display: none; }

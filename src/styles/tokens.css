@@ -1,0 +1,461 @@
+/**
+ * UI Astra design tokens — GENERATED from the Figma library
+ * (file yZYz4peW85l19Cprb7K2CF) via the Figma Plugin API. Do not edit by hand;
+ * every value here is read directly from Figma variables/styles.
+ *
+ * Collections: Primitives (123) · Color mode (93, Light/Dark) ·
+ * Theme/accent (Green/Gray/Blue) · Corner (Rounded/Sharp/pull).
+ */
+
+:root {
+  /* Primitives — Color/Base */
+  --ui-white: #ffffff;
+  --ui-black: #000000;
+
+  /* Primitives — gray */
+  --ui-gray-10: #d6d6d6;
+  --ui-gray-20: #b8b8b8;
+  --ui-gray-30: #949494;
+  --ui-gray-40: #787878;
+  --ui-gray-50: #545454;
+  --ui-gray-100: #383838;
+  --ui-gray-200: #333333;
+  --ui-gray-300: #2e2e2e;
+  --ui-gray-400: #2c2c2c;
+  --ui-gray-500: #272727;
+  --ui-gray-600: #242424;
+  --ui-gray-700: #222222;
+  --ui-gray-800: #1e1e1e;
+  --ui-gray-900: #141414;
+  --ui-gray-950: #121212;
+
+  /* Primitives — ngray */
+  --ui-ngray-50: #f9fafb;
+  --ui-ngray-100: #f6f7f8;
+  --ui-ngray-200: #f2f4f5;
+  --ui-ngray-300: #dadee2;
+  --ui-ngray-400: #c8cfd5;
+  --ui-ngray-500: #b7bfc7;
+  --ui-ngray-600: #a3adb8;
+  --ui-ngray-700: #8c99a6;
+  --ui-ngray-800: #70808f;
+  --ui-ngray-900: #4e5964;
+  --ui-ngray-950: #434d56;
+  --ui-ngray-1000: #384048;
+  --ui-ngray-1050: #21262b;
+  --ui-ngray-1100: #191c20;
+  --ui-ngray-1150: #101214;
+
+  /* Primitives — lgreen */
+  --ui-lgreen-50: #e0fff8;
+  --ui-lgreen-100: #c2fff1;
+  --ui-lgreen-200: #85ffe2;
+  --ui-lgreen-300: #4dffd5;
+  --ui-lgreen-400: #0fffc7;
+  --ui-lgreen-500: #00d2a0;
+  --ui-lgreen-600: #00a881;
+  --ui-lgreen-700: #008062;
+  --ui-lgreen-800: #00523f;
+  --ui-lgreen-900: #00291f;
+  --ui-lgreen-950: #001410;
+
+  /* Primitives — lblue */
+  --ui-lblue-50: #ebfeff;
+  --ui-lblue-100: #d6fcff;
+  --ui-lblue-200: #adfaff;
+  --ui-lblue-300: #85f7ff;
+  --ui-lblue-400: #61f4ff;
+  --ui-lblue-500: #37f3ff;
+  --ui-lblue-600: #00e9fa;
+  --ui-lblue-700: #00abb8;
+  --ui-lblue-800: #00727a;
+  --ui-lblue-900: #00393d;
+  --ui-lblue-950: #001d1f;
+
+  /* Primitives — blue */
+  --ui-blue-50: #e0ebff;
+  --ui-blue-100: #c7daff;
+  --ui-blue-200: #8fb4ff;
+  --ui-blue-300: #578fff;
+  --ui-blue-400: #1f69ff;
+  --ui-blue-500: #004de5;
+  --ui-blue-600: #003bc4;
+  --ui-blue-700: #002ca4;
+  --ui-blue-800: #001e84;
+  --ui-blue-900: #000f2e;
+  --ui-blue-950: #000714;
+
+  /* Primitives — red */
+  --ui-red-50: #ffebeb;
+  --ui-red-100: #ffd8d6;
+  --ui-red-200: #ffb0ad;
+  --ui-red-300: #ff8985;
+  --ui-red-400: #ff615c;
+  --ui-red-500: #ff3c35;
+  --ui-red-600: #f50800;
+  --ui-red-700: #b80600;
+  --ui-red-800: #7a0400;
+  --ui-red-900: #3d0200;
+  --ui-red-950: #1f0100;
+
+  /* Primitives — green */
+  --ui-green-50: #eafaef;
+  --ui-green-100: #d5f6de;
+  --ui-green-200: #a8ebba;
+  --ui-green-300: #7ee299;
+  --ui-green-400: #50d774;
+  --ui-green-500: #2dc656;
+  --ui-green-600: #249e44;
+  --ui-green-700: #1b7934;
+  --ui-green-800: #124f22;
+  --ui-green-900: #092a12;
+  --ui-green-950: #051509;
+
+  /* Primitives — yellow */
+  --ui-yellow-50: #fff9e5;
+  --ui-yellow-100: #fff2cc;
+  --ui-yellow-200: #ffe699;
+  --ui-yellow-300: #ffd966;
+  --ui-yellow-400: #ffcc33;
+  --ui-yellow-500: #ffbf00;
+  --ui-yellow-600: #cc9900;
+  --ui-yellow-700: #997300;
+  --ui-yellow-800: #664d00;
+  --ui-yellow-900: #332600;
+  --ui-yellow-950: #191300;
+
+  /* Primitives — Spacing (px) */
+  --ui-space-1: 1px;
+  --ui-space-2: 2px;
+  --ui-space-4: 4px;
+  --ui-space-6: 6px;
+  --ui-space-8: 8px;
+  --ui-space-12: 12px;
+  --ui-space-16: 16px;
+  --ui-space-20: 20px;
+  --ui-space-24: 24px;
+  --ui-space-32: 32px;
+  --ui-space-40: 40px;
+  --ui-space-48: 48px;
+  --ui-space-56: 56px;
+  --ui-space-64: 64px;
+
+  /* Primitives — Corner ramp (px) */
+  --ui-corner-0: 0px;
+  --ui-corner-12: 12px;
+  --ui-corner-16: 16px;
+  --ui-corner-20: 20px;
+  --ui-corner-24: 24px;
+  --ui-corner-999: 999px;
+  --ui-corner-01: 1px;
+  --ui-corner-02: 2px;
+  --ui-corner-04: 4px;
+  --ui-corner-06: 6px;
+  --ui-corner-08: 8px;
+
+  /* Theme / accent ramp (default: Green) — swapped by [data-accent] */
+  --ui-accent-50: var(--ui-lgreen-50);
+  --ui-accent-100: var(--ui-lgreen-100);
+  --ui-accent-200: var(--ui-lgreen-200);
+  --ui-accent-300: var(--ui-lgreen-300);
+  --ui-accent-400: var(--ui-lgreen-400);
+  --ui-accent-500: var(--ui-lgreen-500);
+  --ui-accent-600: var(--ui-lgreen-600);
+  --ui-accent-700: var(--ui-lgreen-700);
+  --ui-accent-800: var(--ui-lgreen-800);
+  --ui-accent-900: var(--ui-lgreen-900);
+
+  /* Semantic radius (default: Rounded) — swapped by [data-radius] */
+  --ui-radius-xs: 1px;
+  --ui-radius-sm: 2px;
+  --ui-radius-md: 4px;
+  --ui-radius-lg: 6px;
+  --ui-radius-xl: 8px;
+  --ui-radius-2xl: 12px;
+  --ui-radius-3xl: 16px;
+  --ui-radius-4x: 20px;
+  --ui-radius-5xl: 24px;
+  --ui-radius-full: 999px;
+
+  /* Semantic colors — "Color mode" (Light) */
+  --ui-surface-bg-1: var(--ui-ngray-50);
+  --ui-dark-overlay-50: #f9fafb0d;
+  --ui-light-overlay-50: #ffffff0d;
+  --ui-surface-bg-2: var(--ui-ngray-100);
+  --ui-light-overlay-100: #ffffff1a;
+  --ui-dark-overlay-100: #f9fafb1a;
+  --ui-dark-overlay-200: #f9fafb33;
+  --ui-light-overlay-200: #ffffff33;
+  --ui-surface-default: var(--ui-ngray-200);
+  --ui-surface-hover: var(--ui-ngray-300);
+  --ui-surface-negative: var(--ui-white);
+  --ui-dark-overlay-300: #f9fafb4d;
+  --ui-light-overlay-300: #ffffff4d;
+  --ui-border-default: var(--ui-ngray-300);
+  --ui-border-hover: var(--ui-ngray-400);
+  --ui-border-pressed: var(--ui-ngray-600);
+  --ui-dark-overlay-400: #f9fafb66;
+  --ui-light-overlay-400: #ffffff66;
+  --ui-light-overlay-500: #ffffff80;
+  --ui-dark-overlay-500: #f9fafb80;
+  --ui-text-title: var(--ui-ngray-1100);
+  --ui-text-subtitle: var(--ui-ngray-900);
+  --ui-light-overlay-600: #ffffff99;
+  --ui-text-body: var(--ui-ngray-800);
+  --ui-dark-overlay-600: #f9fafb99;
+  --ui-light-overlay-700: #ffffffb2;
+  --ui-dark-overlay-700: #f9fafbb2;
+  --ui-text-caption: var(--ui-ngray-700);
+  --ui-light-overlay-800: #ffffffcc;
+  --ui-dark-overlay-800: #f9fafbcc;
+  --ui-light-overlay-900: #ffffffe5;
+  --ui-text-negative: var(--ui-ngray-50);
+  --ui-dark-overlay-900: #f9fafbe5;
+  --ui-dark-overlay-950: #f9fafb;
+  --ui-text-disable: var(--ui-ngray-300);
+  --ui-light-overlay-950: #ffffff;
+  --ui-text-on-solid: var(--ui-ngray-50);
+  --ui-primary-surface-default-subtle: var(--ui-accent-50);
+  --ui-primary-surface-default-light: var(--ui-accent-400);
+  --ui-primary-surface-default: var(--ui-accent-500);
+  --ui-primary-surface-default-dark: var(--ui-accent-600);
+  --ui-primary-border-default: var(--ui-accent-600);
+  --ui-primary-border-hover: var(--ui-accent-700);
+  --ui-primary-border-default-dark: var(--ui-accent-800);
+  --ui-primary-text-link-lable: var(--ui-accent-600);
+  --ui-secondary-surface-default-subtle: var(--ui-lblue-50);
+  --ui-secondary-surface-default-light: var(--ui-lblue-300);
+  --ui-secondary-surface-default: var(--ui-lblue-500);
+  --ui-secondary-surface-default-dark: var(--ui-lblue-700);
+  --ui-secondary-border-default: var(--ui-lblue-200);
+  --ui-secondary-border-hover: var(--ui-lblue-500);
+  --ui-secondary-border-default-dark: var(--ui-lblue-700);
+  --ui-secondary-text-link-lable: var(--ui-lblue-600);
+  --ui-info-surface-default-subtle: var(--ui-blue-50);
+  --ui-info-surface-default-light: var(--ui-blue-400);
+  --ui-info-surface-default: var(--ui-blue-500);
+  --ui-info-surface-default-dark: var(--ui-blue-600);
+  --ui-info-border-default: var(--ui-blue-200);
+  --ui-info-border-hover: var(--ui-blue-500);
+  --ui-info-border-default-dark: var(--ui-blue-700);
+  --ui-info-text-link-lable: var(--ui-blue-400);
+  --ui-error-surface-default-subtle: var(--ui-red-50);
+  --ui-error-surface-default-light: var(--ui-red-400);
+  --ui-error-surface-default: var(--ui-red-500);
+  --ui-error-surface-default-dark: var(--ui-red-600);
+  --ui-error-border-default: var(--ui-red-700);
+  --ui-error-border-hover: var(--ui-red-700);
+  --ui-error-border-default-dark: var(--ui-red-800);
+  --ui-error-text-link-lable: var(--ui-red-600);
+  --ui-warning-surface-default-subtle: var(--ui-yellow-50);
+  --ui-warning-surface-default-light: var(--ui-yellow-300);
+  --ui-warning-surface-default: var(--ui-yellow-500);
+  --ui-warning-surface-default-dark: var(--ui-yellow-700);
+  --ui-warning-border-default-light: var(--ui-yellow-400);
+  --ui-warning-border-disable: var(--ui-yellow-500);
+  --ui-warning-border-default-dark: var(--ui-yellow-700);
+  --ui-warning-text-link-lable: var(--ui-yellow-600);
+  --ui-success-surface-default-subtle: var(--ui-green-50);
+  --ui-success-surface-default-light: var(--ui-green-300);
+  --ui-success-surface-default: var(--ui-green-500);
+  --ui-success-surface-default-dark: var(--ui-green-700);
+  --ui-success-border-default: var(--ui-green-400);
+  --ui-success-border-hover: var(--ui-green-500);
+  --ui-success-border-default-dark: var(--ui-green-700);
+  --ui-success-text-link-lable: var(--ui-green-600);
+  --ui-button-border-hover: var(--ui-ngray-1100);
+  --ui-button-switch-off: var(--ui-ngray-300);
+  --ui-button-border-default: var(--ui-ngray-1100);
+  --ui-button-switch-on: var(--ui-accent-400);
+  --ui-button-surface-default: var(--ui-ngray-1050);
+  --ui-button-surface-hover: var(--ui-ngray-1150);
+  --ui-glass-surface-default: var(--ui-light-overlay-500);
+  --ui-glass-surface-hover: var(--ui-light-overlay-700);
+
+  /* Typography */
+  --ui-font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --ui-font-weight-light: 300;
+  --ui-font-weight-regular: 400;
+  --ui-font-weight-medium: 500;
+  --ui-font-weight-bold: 700;
+
+  /* Shadows (effect styles) */
+  --ui-shadow-xs: 0 2px 4px 0 #5a5e6b1a;
+  --ui-shadow-sm: 0 2px 4px 0 #5a5e6b14, 0 16px 32px -4px #5a5e6b0a;
+  --ui-shadow-md: 0 2px 4px 0 #5a5e6b1f, 0 24px 48px -8px #5a5e6b0f;
+  --ui-shadow-lg: 0 1px 3px 0 #5a5e6b1a, 0 5px 5px 0 #5a5e6b17, 0 12px 7px 0 #5a5e6b0d, 0 22px 9px 0 #5a5e6b03, 0 34px 9px 0 #5a5e6b00;
+  --ui-shadow-xl: 0 2px 5px 0 #5a5e6b1a, 0 9px 9px 0 #5a5e6b17, 0 20px 12px 0 #5a5e6b0d, 0 35px 14px 0 #5a5e6b03, 0 54px 15px 0 #5a5e6b00;
+  --ui-shadow-xxl: 0 4px 9px 0 #5a5e6b1a, 0 17px 17px 0 #5a5e6b17, 0 37px 22px 0 #5a5e6b0d, 0 66px 26px 0 #5a5e6b03, 0 103px 29px 0 #5a5e6b00;
+
+  /* Focus ring ("Button Focused" effect) */
+  --ui-focus-ring: 0 0 0 1.5px var(--ui-blue-300), 0 0 0 5px #578fff33;
+
+  /* Backdrop blur radii (px) */
+  --ui-blur-xs: 8px;
+  --ui-blur-sm: 16px;
+  --ui-blur-md: 32px;
+  --ui-blur-lg: 48px;
+  --ui-blur-xl: 64px;
+
+  /* Back-compat aliases (names used before the full extraction) */
+  --ui-color-white: var(--ui-white);
+  --ui-color-blue-300: var(--ui-blue-300);
+  --ui-color-neutral-gray-1000: var(--ui-ngray-1000);
+  --ui-color-light-green-500: var(--ui-lgreen-500);
+  --ui-error-surface-strong: var(--ui-error-surface-default-dark);
+  --ui-corner-sm: 2px;
+  --ui-corner-lg: 6px;
+  --ui-corner-3xl: 16px;
+  --ui-corner-4xl: 20px;
+  --ui-corner-5xl: 24px;
+  --ui-corner-full: 999px;
+}
+
+/* Dark mode — "Color mode" Dark values */
+:root[data-theme="dark"] {
+  --ui-surface-bg-1: var(--ui-ngray-1150);
+  --ui-dark-overlay-50: #21262b0d;
+  --ui-light-overlay-50: #ffffff0d;
+  --ui-surface-bg-2: var(--ui-ngray-1100);
+  --ui-light-overlay-100: #ffffff1a;
+  --ui-dark-overlay-100: #21262b1a;
+  --ui-dark-overlay-200: #21262b33;
+  --ui-light-overlay-200: #ffffff33;
+  --ui-surface-default: var(--ui-ngray-1050);
+  --ui-surface-hover: var(--ui-ngray-1000);
+  --ui-surface-negative: var(--ui-ngray-1050);
+  --ui-dark-overlay-300: #21262b4d;
+  --ui-light-overlay-300: #ffffff4d;
+  --ui-border-default: var(--ui-ngray-1000);
+  --ui-border-hover: var(--ui-ngray-950);
+  --ui-border-pressed: var(--ui-ngray-300);
+  --ui-dark-overlay-400: #21262b66;
+  --ui-light-overlay-400: #ffffff66;
+  --ui-light-overlay-500: #ffffff80;
+  --ui-dark-overlay-500: #21262b80;
+  --ui-text-title: var(--ui-ngray-200);
+  --ui-text-subtitle: var(--ui-ngray-300);
+  --ui-light-overlay-600: #ffffff99;
+  --ui-text-body: var(--ui-ngray-50);
+  --ui-dark-overlay-600: #21262b99;
+  --ui-light-overlay-700: #ffffffb2;
+  --ui-dark-overlay-700: #21262bb2;
+  --ui-text-caption: var(--ui-ngray-700);
+  --ui-light-overlay-800: #ffffffcc;
+  --ui-dark-overlay-800: #21262bcc;
+  --ui-light-overlay-900: #ffffffe5;
+  --ui-text-negative: var(--ui-ngray-800);
+  --ui-dark-overlay-900: #21262be5;
+  --ui-dark-overlay-950: #21262b;
+  --ui-text-disable: var(--ui-ngray-900);
+  --ui-light-overlay-950: #ffffff;
+  --ui-text-on-solid: var(--ui-ngray-1150);
+  --ui-primary-surface-default-subtle: var(--ui-accent-50);
+  --ui-primary-surface-default-light: var(--ui-accent-500);
+  --ui-primary-surface-default: var(--ui-accent-600);
+  --ui-primary-surface-default-dark: var(--ui-accent-700);
+  --ui-primary-border-default: var(--ui-accent-500);
+  --ui-primary-border-hover: var(--ui-accent-600);
+  --ui-primary-border-default-dark: var(--ui-accent-700);
+  --ui-primary-text-link-lable: var(--ui-accent-600);
+  --ui-secondary-surface-default-subtle: var(--ui-lblue-700);
+  --ui-secondary-surface-default-light: var(--ui-lblue-700);
+  --ui-secondary-surface-default: var(--ui-lblue-500);
+  --ui-secondary-surface-default-dark: var(--ui-lblue-300);
+  --ui-secondary-border-default: var(--ui-lblue-700);
+  --ui-secondary-border-hover: var(--ui-lblue-500);
+  --ui-secondary-border-default-dark: var(--ui-lblue-200);
+  --ui-secondary-text-link-lable: var(--ui-lblue-400);
+  --ui-info-surface-default-subtle: var(--ui-blue-600);
+  --ui-info-surface-default-light: var(--ui-blue-500);
+  --ui-info-surface-default: var(--ui-blue-400);
+  --ui-info-surface-default-dark: var(--ui-blue-50);
+  --ui-info-border-default: var(--ui-blue-700);
+  --ui-info-border-hover: var(--ui-blue-500);
+  --ui-info-border-default-dark: var(--ui-blue-200);
+  --ui-info-text-link-lable: var(--ui-blue-300);
+  --ui-error-surface-default-subtle: var(--ui-red-600);
+  --ui-error-surface-default-light: var(--ui-red-500);
+  --ui-error-surface-default: var(--ui-red-600);
+  --ui-error-surface-default-dark: var(--ui-red-700);
+  --ui-error-border-default: var(--ui-red-700);
+  --ui-error-border-hover: var(--ui-red-600);
+  --ui-error-border-default-dark: var(--ui-red-500);
+  --ui-error-text-link-lable: var(--ui-red-400);
+  --ui-warning-surface-default-subtle: var(--ui-yellow-700);
+  --ui-warning-surface-default-light: var(--ui-yellow-500);
+  --ui-warning-surface-default: var(--ui-yellow-300);
+  --ui-warning-surface-default-dark: var(--ui-yellow-50);
+  --ui-warning-border-default-light: var(--ui-yellow-700);
+  --ui-warning-border-disable: var(--ui-yellow-500);
+  --ui-warning-border-default-dark: var(--ui-yellow-400);
+  --ui-warning-text-link-lable: var(--ui-yellow-400);
+  --ui-success-surface-default-subtle: var(--ui-green-700);
+  --ui-success-surface-default-light: var(--ui-green-500);
+  --ui-success-surface-default: var(--ui-green-300);
+  --ui-success-surface-default-dark: var(--ui-green-50);
+  --ui-success-border-default: var(--ui-green-700);
+  --ui-success-border-hover: var(--ui-green-500);
+  --ui-success-border-default-dark: var(--ui-green-400);
+  --ui-success-text-link-lable: var(--ui-green-400);
+  --ui-button-border-hover: var(--ui-ngray-300);
+  --ui-button-switch-off: var(--ui-ngray-950);
+  --ui-button-border-default: var(--ui-ngray-100);
+  --ui-button-switch-on: var(--ui-accent-500);
+  --ui-button-surface-default: var(--ui-ngray-50);
+  --ui-button-surface-hover: var(--ui-ngray-200);
+  --ui-glass-surface-default: var(--ui-dark-overlay-500);
+  --ui-glass-surface-hover: var(--ui-dark-overlay-700);
+}
+
+:root[data-accent="gray"] {
+  --ui-accent-50: var(--ui-ngray-50);
+  --ui-accent-100: var(--ui-ngray-100);
+  --ui-accent-200: var(--ui-ngray-200);
+  --ui-accent-300: var(--ui-ngray-300);
+  --ui-accent-400: var(--ui-ngray-400);
+  --ui-accent-500: var(--ui-ngray-500);
+  --ui-accent-600: var(--ui-ngray-600);
+  --ui-accent-700: var(--ui-ngray-700);
+  --ui-accent-800: var(--ui-ngray-800);
+  --ui-accent-900: var(--ui-ngray-900);
+}
+
+:root[data-accent="blue"] {
+  --ui-accent-50: var(--ui-blue-50);
+  --ui-accent-100: var(--ui-blue-100);
+  --ui-accent-200: var(--ui-blue-200);
+  --ui-accent-300: var(--ui-blue-300);
+  --ui-accent-400: var(--ui-blue-400);
+  --ui-accent-500: var(--ui-blue-500);
+  --ui-accent-600: var(--ui-blue-600);
+  --ui-accent-700: var(--ui-blue-700);
+  --ui-accent-800: var(--ui-blue-800);
+  --ui-accent-900: var(--ui-blue-900);
+}
+
+:root[data-radius="sharp"] {
+  --ui-radius-xs: 0px;
+  --ui-radius-sm: 0px;
+  --ui-radius-md: 0px;
+  --ui-radius-lg: 0px;
+  --ui-radius-xl: 0px;
+  --ui-radius-2xl: 0px;
+  --ui-radius-3xl: 0px;
+  --ui-radius-4x: 0px;
+  --ui-radius-5xl: 0px;
+  --ui-radius-full: 0px;
+}
+
+:root[data-radius="pill"] {
+  --ui-radius-xs: 999px;
+  --ui-radius-sm: 999px;
+  --ui-radius-md: 999px;
+  --ui-radius-lg: 999px;
+  --ui-radius-xl: 999px;
+  --ui-radius-2xl: 999px;
+  --ui-radius-3xl: 999px;
+  --ui-radius-4x: 999px;
+  --ui-radius-5xl: 999px;
+  --ui-radius-full: 999px;
+}

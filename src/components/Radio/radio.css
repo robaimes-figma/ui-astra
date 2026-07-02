@@ -1,0 +1,30 @@
+/* Radio — UI Astra "Radio" (1832:103035).
+   Circle sm24/md32/xl40, radius full; unselected bg-2 + border; selected accent-500 + inner dot. */
+.ui-radio { display: inline-flex; position: relative; flex-shrink: 0; cursor: pointer; }
+.ui-radio__input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.ui-radio__circle {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  border-radius: 9999px; border: 1.5px solid var(--ui-border-default);
+  background: var(--ui-surface-bg-2);
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+.ui-radio--sm .ui-radio__circle { width: 24px; height: 24px; }
+.ui-radio--md .ui-radio__circle { width: 32px; height: 32px; }
+.ui-radio--xl .ui-radio__circle { width: 40px; height: 40px; }
+.ui-radio__dot { border-radius: 9999px; background: var(--ui-primary-surface-default-subtle); }
+.ui-radio--sm .ui-radio__dot { width: 12px; height: 12px; }
+.ui-radio--md .ui-radio__dot { width: 16px; height: 16px; }
+.ui-radio--xl .ui-radio__dot { width: 20px; height: 20px; }
+
+.ui-radio__circle[data-checked="true"] { background: var(--ui-primary-surface-default); border-color: transparent; }
+.ui-radio:hover .ui-radio__circle { border-color: var(--ui-border-hover); }
+.ui-radio--error .ui-radio__circle { border-color: var(--ui-error-surface-default); }
+.ui-radio--disabled { opacity: 0.5; pointer-events: none; }
+.ui-radio__input:focus-visible + .ui-radio__circle { box-shadow: var(--ui-focus-ring); outline: none; }
+
+.ui-radio-item { display: inline-flex; align-items: flex-start; gap: var(--ui-space-8); font-family: var(--ui-font-family); }
+.ui-radio-item--reverse { flex-direction: row-reverse; justify-content: space-between; width: 100%; }
+.ui-radio-item__text { display: flex; flex-direction: column; gap: 2px; }
+.ui-radio-item__label { font: 500 14px/22px var(--ui-font-family); color: var(--ui-text-title); }
+.ui-radio-item__hint { font: 400 12px/18px var(--ui-font-family); color: var(--ui-text-body); }
+.ui-radio-item--error .ui-radio-item__hint { color: var(--ui-error-surface-default); }

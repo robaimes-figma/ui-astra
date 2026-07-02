@@ -1,0 +1,16 @@
+/* Value paginator — UI Astra "Value paginator" (7042:9914). Prev / value / next. */
+.ui-valuepag { display: inline-flex; align-items: center; gap: 8px; font-family: var(--ui-font-family); }
+.ui-valuepag__nav {
+  display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+  background: none; border: none; padding: 0; color: var(--ui-text-subtitle);
+}
+.ui-valuepag__nav:disabled { opacity: 0.4; cursor: not-allowed; }
+.ui-valuepag__value {
+  display: inline-flex; align-items: center; justify-content: center;
+  color: var(--ui-white); background: var(--ui-accent-500);
+  font: 400 12px/18px var(--ui-font-family);
+}
+.ui-valuepag--gradient .ui-valuepag__value { background: linear-gradient(180deg, var(--ui-accent-400), var(--ui-accent-600)); }
+.ui-valuepag--sm .ui-valuepag__value { min-width: 20px; height: 20px; border-radius: var(--ui-radius-xl); font-size: 12px; }
+.ui-valuepag--md .ui-valuepag__value { min-width: 24px; height: 24px; border-radius: var(--ui-radius-2xl); font-size: 14px; }
+.ui-valuepag--lg .ui-valuepag__value { min-width: 28px; height: 28px; border-radius: var(--ui-radius-2xl); font-size: 16px; }

@@ -1,0 +1,6 @@
+/* Avatar & Label — UI Astra "Avatar & Label" (1868:68989). */
+.ui-avatar-label { display: inline-flex; align-items: center; gap: var(--ui-space-8); font-family: var(--ui-font-family); }
+.ui-avatar-label--vertical { flex-direction: column; text-align: center; }
+.ui-avatar-label__text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.ui-avatar-label__name { font: 500 14px/22px var(--ui-font-family); color: var(--ui-text-title); }
+.ui-avatar-label__subtitle { font: 400 12px/18px var(--ui-font-family); color: var(--ui-text-body); }

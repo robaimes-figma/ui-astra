@@ -1,0 +1,16 @@
+/* Breadcrumb — UI Astra "Breadcrumb" + "Breadcrumb item" (1871:93489).
+   Item: H pad 4/8 gap 6, label 14 Medium; link → Title, current → Caption. */
+.ui-breadcrumb { display: inline-flex; align-items: center; gap: 2px; font-family: var(--ui-font-family); }
+.ui-breadcrumb__sep { display: inline-flex; align-items: center; color: var(--ui-text-caption); }
+.ui-crumb {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 8px; border-radius: var(--ui-radius-lg);
+  color: var(--ui-text-title); text-decoration: none;
+  font: 500 14px/22px var(--ui-font-family);
+  transition: background-color 120ms ease, color 120ms ease;
+}
+.ui-crumb__icon { display: inline-flex; align-items: center; justify-content: center; color: currentColor; }
+.ui-crumb:hover,
+.ui-crumb[data-state="hover"] { background: var(--ui-surface-default); }
+.ui-crumb--current { color: var(--ui-text-caption); pointer-events: none; }
+.ui-crumb--disabled { color: var(--ui-text-disable); pointer-events: none; }

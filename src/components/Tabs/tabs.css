@@ -1,0 +1,23 @@
+/* Tabs — UI Astra "Tabs" (2532:65394).
+   Item H pad 12/16 gap 4, h48 (lg); text 14 Medium Body; active → Title + accent underline. */
+.ui-tabs { display: inline-flex; align-items: stretch; gap: 4px; border-bottom: 1.5px solid var(--ui-border-default); font-family: var(--ui-font-family); }
+.ui-tab {
+  display: inline-flex; align-items: center; gap: 4px; cursor: pointer;
+  background: none; border: none; padding: 12px 16px;
+  color: var(--ui-text-body); font: 500 14px/24px var(--ui-font-family);
+  border-bottom: 2px solid transparent; margin-bottom: -1.5px;
+  transition: color 120ms ease, border-color 120ms ease;
+}
+.ui-tab__icon { display: inline-flex; align-items: center; color: var(--ui-text-subtitle); }
+.ui-tab__tag { display: inline-flex; }
+.ui-tab:hover { color: var(--ui-text-title); }
+.ui-tab--active { color: var(--ui-text-title); border-bottom-color: var(--ui-accent-500); }
+.ui-tab:disabled { color: var(--ui-text-disable); cursor: not-allowed; }
+
+.ui-tabs--md .ui-tab { padding: 8px 14px; height: 40px; }
+.ui-tabs--sm .ui-tab { padding: 6px 12px; height: 32px; font-size: 12px; }
+
+/* v2 fills the active tab instead of underlining */
+.ui-tabs--v2 { border-bottom: none; gap: 8px; }
+.ui-tabs--v2 .ui-tab { border-bottom: none; border-radius: var(--ui-radius-3xl); margin-bottom: 0; }
+.ui-tabs--v2 .ui-tab--active { background: var(--ui-surface-default); color: var(--ui-text-title); }

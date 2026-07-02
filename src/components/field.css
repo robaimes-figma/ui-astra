@@ -1,0 +1,91 @@
+/* Shared field shell for Input, Dropdown, Text area.
+   Specs + token bindings extracted from Figma "Input" (6898:12804):
+   heights Sm48/Md56/Lg64, padding 4px 16px, gap 16, radius 16 (Corner 3Xl). */
+.ui-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-8);
+  font-family: var(--ui-font-family);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ui-field__control {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-sizing: border-box;
+  padding: 4px 16px;
+  border: 1px solid transparent;
+  border-radius: var(--ui-radius-3xl);
+  background: var(--ui-surface-default);
+  color: var(--ui-text-body);
+  transition: border-color 120ms ease, background-color 120ms ease, box-shadow 120ms ease;
+}
+
+/* Sizes (field height) */
+.ui-field--sm .ui-field__control { height: 48px; }
+.ui-field--md .ui-field__control { height: 56px; }
+.ui-field--lg .ui-field__control { height: 64px; }
+
+/* Shape (Figma "Style") */
+.ui-field--default   .ui-field__control { border-radius: var(--ui-radius-3xl); }
+.ui-field--sharp     .ui-field__control { border-radius: 0; border-color: var(--ui-border-default); }
+.ui-field--pill      .ui-field__control { border-radius: 9999px; border-color: var(--ui-border-default); }
+.ui-field--underline .ui-field__control {
+  border-radius: 0;
+  border-color: transparent;
+  border-bottom-color: var(--ui-border-default);
+}
+
+/* Outline (transparent surface + border) */
+.ui-field--outline .ui-field__control {
+  background: transparent;
+  border-color: var(--ui-border-default);
+}
+
+/* Interaction / states */
+.ui-field__control:hover,
+.ui-field[data-state="hover"] .ui-field__control { border-color: var(--ui-border-hover); }
+.ui-field__control:focus-within { border-color: var(--ui-border-hover); box-shadow: var(--ui-focus-ring); }
+
+.ui-field--error .ui-field__control,
+.ui-field[data-state="error"] .ui-field__control { border-color: var(--ui-error-surface-default); }
+.ui-field--error .ui-field__hint { color: var(--ui-error-surface-default); }
+
+.ui-field--disabled { opacity: 0.5; pointer-events: none; }
+
+/* Content */
+.ui-field__main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+}
+.ui-field__input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font: 400 12px/18px var(--ui-font-family);
+  color: var(--ui-text-title);
+}
+.ui-field__input::placeholder { color: var(--ui-text-body); }
+.ui-field__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--ui-text-body);
+}
+.ui-field__hint { font: 400 12px/18px var(--ui-font-family); color: var(--ui-text-body); }
+
+/* Text area specifics */
+.ui-field--textarea .ui-field__control { height: auto; align-items: stretch; padding: 12px 16px; }
+.ui-field--textarea .ui-field__input { resize: vertical; min-height: 72px; font-family: var(--ui-font-family); }
+
+/* Dropdown chevron rotates when open */
+.ui-field__chevron { transition: transform 150ms ease; }
+.ui-field[data-open="true"] .ui-field__chevron { transform: rotate(180deg); }

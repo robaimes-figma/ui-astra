@@ -1,0 +1,19 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#F2F4F7"/>
+<g id="Icons - Linear style">
+<path d="M-1328 -596C-1328 -618.091 -1310.09 -636 -1288 -636H3016C3038.09 -636 3056 -618.091 3056 -596V2408C3056 2430.09 3038.09 2448 3016 2448H-1288C-1310.09 2448 -1328 2430.09 -1328 2408V-596Z" fill="white"/>
+<g id="Frame 1171276592">
+<g id="Linear Icons light mode">
+<path d="M-1240 -124C-1240 -141.673 -1225.67 -156 -1208 -156H776C793.673 -156 808 -141.673 808 -124V2088C808 2105.67 793.673 2120 776 2120H-1208C-1225.67 2120 -1240 2105.67 -1240 2088V-124Z" fill="#F9FAFB"/>
+<g id="uiastra/linear/edit">
+<g id="Group ">
+<path id="Vector" d="M22 18V18.6667C22 20.5076 20.5076 22 18.6667 22H5.33333C3.49238 22 2 20.5076 2 18.6667V18" stroke="#4E5964" stroke-width="1.5" stroke-linecap="round"/>
+<path id="Path" fill-rule="evenodd" clip-rule="evenodd" d="M7.4048 11.1062L13.0741 2.99909C13.4236 2.49921 13.9636 2.15449 14.5753 2.04075C15.1869 1.92701 15.82 2.05359 16.3355 2.39262L18.9697 4.12543C20.0429 4.83143 20.3229 6.24759 19.595 7.28853L13.9257 15.3956C13.5761 15.8955 13.0361 16.2402 12.4245 16.354L9.06104 16.9794C8.42423 17.0978 7.809 16.6931 7.6869 16.0755L7.04201 12.8134C6.92475 12.2202 7.05525 11.6061 7.4048 11.1062Z" stroke="#4E5964" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line id="Vector_2" x1="10.85" y1="12.5496" x2="11.15" y2="12.1496" stroke="#4E5964" stroke-width="1.5" stroke-linecap="round"/>
+<line id="Vector_3" x1="11.1092" y1="6.63042" x2="16.6813" y2="10.0967" stroke="#4E5964" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

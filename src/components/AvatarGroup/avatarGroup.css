@@ -1,0 +1,18 @@
+/* Avatar group — UI Astra "Avatar group" (2529:23707). Overlapping stack. */
+.ui-avatar-group { display: inline-flex; align-items: center; gap: var(--ui-space-8); font-family: var(--ui-font-family); }
+.ui-avatar-group--right { flex-direction: row-reverse; }
+.ui-avatar-group__stack { display: inline-flex; align-items: center; }
+.ui-avatar-group__item { display: inline-flex; border-radius: 9999px; box-shadow: 0 0 0 2px var(--ui-surface-negative); }
+.ui-avatar-group__item:not(:first-child) { margin-left: -8px; }
+.ui-avatar-group--xs .ui-avatar-group__item:not(:first-child),
+.ui-avatar-group--sm .ui-avatar-group__item:not(:first-child) { margin-left: -6px; }
+.ui-avatar-group--xl .ui-avatar-group__item:not(:first-child),
+.ui-avatar-group--xxl .ui-avatar-group__item:not(:first-child) { margin-left: -12px; }
+.ui-avatar-group__more {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 24px; height: 24px; padding: 0 6px; margin-left: -6px;
+  border-radius: 9999px; background: var(--ui-surface-hover); color: var(--ui-text-title);
+  box-shadow: 0 0 0 2px var(--ui-surface-negative);
+  font: 500 12px/18px var(--ui-font-family);
+}
+.ui-avatar-group__label { font: 400 12px/18px var(--ui-font-family); color: var(--ui-text-body); }

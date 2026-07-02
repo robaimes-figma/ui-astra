@@ -1,0 +1,15 @@
+/* Toggle counter — UI Astra "Toggle counter" (1850:54). Icon + count; pressed → accent. */
+.ui-togglecounter {
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+  background: none; border: none; padding: 6px; border-radius: var(--ui-radius-2xl);
+  color: var(--ui-text-body); font-family: var(--ui-font-family); font-weight: 500;
+  transition: color 120ms ease, background-color 120ms ease;
+}
+.ui-togglecounter--v { flex-direction: column; }
+.ui-togglecounter__icon { display: inline-flex; align-items: center; justify-content: center; }
+.ui-togglecounter:hover { background: var(--ui-surface-default); }
+.ui-togglecounter--pressed { color: var(--ui-primary-surface-default); }
+.ui-togglecounter--sm { font-size: 12px; }
+.ui-togglecounter--md { font-size: 14px; }
+.ui-togglecounter--xl { font-size: 16px; }
+.ui-togglecounter:focus-visible { outline: none; box-shadow: var(--ui-focus-ring); }

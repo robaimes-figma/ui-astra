@@ -1,0 +1,27 @@
+/* Tooltip — UI Astra "Tooltip" (2532:61353).
+   Bubble: bg Text-icon/Title (#191c20), text Text button, radius 16, pad 12, 12px Regular. */
+.ui-tooltip { position: relative; display: inline-flex; }
+.ui-tooltip__bubble {
+  position: absolute; z-index: 10; white-space: nowrap;
+  display: inline-flex; align-items: center;
+  padding: 8px 12px; border-radius: var(--ui-radius-3xl);
+  background: var(--ui-text-title); color: var(--ui-text-on-solid);
+  font: 400 12px/18px var(--ui-font-family);
+  opacity: 0; visibility: hidden; transition: opacity 120ms ease;
+  pointer-events: none;
+}
+.ui-tooltip:hover .ui-tooltip__bubble,
+.ui-tooltip:focus-within .ui-tooltip__bubble,
+.ui-tooltip--open .ui-tooltip__bubble { opacity: 1; visibility: visible; }
+
+.ui-tooltip__arrow { position: absolute; width: 8px; height: 8px; background: inherit; transform: rotate(45deg); }
+
+/* placement */
+.ui-tooltip--up .ui-tooltip__bubble { bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%); }
+.ui-tooltip--up .ui-tooltip__arrow { bottom: -4px; left: 50%; margin-left: -4px; }
+.ui-tooltip--down .ui-tooltip__bubble { top: calc(100% + 8px); left: 50%; transform: translateX(-50%); }
+.ui-tooltip--down .ui-tooltip__arrow { top: -4px; left: 50%; margin-left: -4px; }
+.ui-tooltip--left .ui-tooltip__bubble { right: calc(100% + 8px); top: 50%; transform: translateY(-50%); }
+.ui-tooltip--left .ui-tooltip__arrow { right: -4px; top: 50%; margin-top: -4px; }
+.ui-tooltip--right .ui-tooltip__bubble { left: calc(100% + 8px); top: 50%; transform: translateY(-50%); }
+.ui-tooltip--right .ui-tooltip__arrow { left: -4px; top: 50%; margin-top: -4px; }

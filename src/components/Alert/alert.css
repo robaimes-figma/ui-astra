@@ -1,0 +1,27 @@
+/* Alert — UI Astra "Info Alert" (4284:5223).
+   Card radius 24 pad 16 gap 16, glass surface. Icon box 48 r16 (colored per type). */
+.ui-alert {
+  display: flex; align-items: flex-start; gap: 16px; box-sizing: border-box;
+  padding: 16px; border-radius: var(--ui-radius-5xl);
+  background: var(--ui-surface-bg-1); border: 1px solid var(--ui-border-default);
+  font-family: var(--ui-font-family);
+}
+.ui-alert__icon {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  width: 48px; height: 48px; border-radius: var(--ui-radius-3xl);
+  background: var(--ui-surface-bg-2); border: 1px solid var(--ui-border-default);
+  color: var(--ui-text-title);
+}
+.ui-alert__content { display: flex; flex-direction: column; gap: 8px; flex: 1; min-width: 0; }
+.ui-alert__title { font: 500 18px/28px var(--ui-font-family); color: var(--ui-text-title); }
+.ui-alert__desc { font: 400 14px/22px var(--ui-font-family); color: var(--ui-text-caption); }
+.ui-alert__actions { display: flex; gap: 8px; margin-top: 4px; }
+.ui-alert__close { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; background: none; border: none; cursor: pointer; color: var(--ui-text-body); }
+
+/* Colored types: filled white-on-color icon + matching title */
+.ui-alert--success .ui-alert__icon { background: var(--ui-success-surface-default); border-color: transparent; color: var(--ui-white); }
+.ui-alert--error   .ui-alert__icon { background: var(--ui-error-surface-default);   border-color: transparent; color: var(--ui-white); }
+.ui-alert--warning .ui-alert__icon { background: var(--ui-warning-surface-default); border-color: transparent; color: var(--ui-white); }
+.ui-alert--success .ui-alert__title { color: var(--ui-success-surface-default); }
+.ui-alert--error   .ui-alert__title { color: var(--ui-error-surface-default); }
+.ui-alert--warning .ui-alert__title { color: var(--ui-warning-surface-default); }

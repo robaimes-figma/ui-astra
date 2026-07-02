@@ -1,0 +1,21 @@
+/* Accordion — UI Astra "Accordion" (1870:88932).
+   Container V pad 12 gap 12 radius 16, bg Surface/Default; title 14 Medium Title;
+   description 12 Regular Caption. */
+.ui-accordion {
+  box-sizing: border-box; border-radius: var(--ui-radius-3xl);
+  background: var(--ui-surface-default); border: 1.5px solid transparent;
+  font-family: var(--ui-font-family); overflow: hidden;
+}
+.ui-accordion--outline { background: transparent; border-color: var(--ui-border-default); }
+.ui-accordion__header {
+  display: flex; align-items: center; gap: 8px; width: 100%; cursor: pointer;
+  background: none; border: none; padding: 12px; text-align: left;
+}
+.ui-accordion__icon { display: inline-flex; align-items: center; color: var(--ui-text-title); }
+.ui-accordion__title { flex: 1; color: var(--ui-text-title); font: 500 14px/24px var(--ui-font-family); }
+.ui-accordion__chevron { display: inline-flex; color: var(--ui-text-title); transition: transform 150ms ease; }
+.ui-accordion__chevron--open { transform: rotate(180deg); }
+.ui-accordion__body { padding: 0 12px 12px; color: var(--ui-text-caption); font: 400 12px/18px var(--ui-font-family); }
+.ui-accordion--md .ui-accordion__title { font-size: 16px; }
+.ui-accordion--xl .ui-accordion__title { font-size: 18px; }
+.ui-accordion--disabled { opacity: 0.5; }

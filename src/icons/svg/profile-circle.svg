@@ -1,0 +1,18 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="24" height="24" fill="#F2F4F7"/>
+<g id="Icons - Linear style">
+<path d="M-1328 -1052C-1328 -1074.09 -1310.09 -1092 -1288 -1092H3016C3038.09 -1092 3056 -1074.09 3056 -1052V1952C3056 1974.09 3038.09 1992 3016 1992H-1288C-1310.09 1992 -1328 1974.09 -1328 1952V-1052Z" fill="white"/>
+<g id="Frame 1171276592">
+<g id="Linear Icons light mode">
+<path d="M-1240 -580C-1240 -597.673 -1225.67 -612 -1208 -612H776C793.673 -612 808 -597.673 808 -580V1632C808 1649.67 793.673 1664 776 1664H-1208C-1225.67 1664 -1240 1649.67 -1240 1632V-580Z" fill="#F9FAFB"/>
+<g id="uiastra/linear/profile-circle">
+<g id="Group">
+<path id="Vector" d="M19 19V17.5C19 15.567 17.433 14 15.5 14H8.5C6.567 14 5 15.567 5 17.5V19" stroke="#4E5964" stroke-width="1.5"/>
+<path id="Vector_2" d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="#4E5964" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle id="Vector_3" cx="12" cy="9" r="3" stroke="#4E5964" stroke-width="1.5"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

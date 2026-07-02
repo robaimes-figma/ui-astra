@@ -1,0 +1,21 @@
+/* Tag — UI Astra "Tag" (1850:6668).
+   xs h24 p0/6 r12; sm h28 p2/6 r12; md h36 p6/12 r16; lg h40 p6/12 r16.
+   fill Surface/Default, border 1.5 Border/Default, text Body. */
+.ui-tag {
+  display: inline-flex; align-items: center; box-sizing: border-box;
+  border: 1.5px solid var(--ui-border-default);
+  background: var(--ui-surface-default);
+  color: var(--ui-text-body);
+  font-family: var(--ui-font-family); font-weight: 500;
+  white-space: nowrap;
+}
+.ui-tag__icon { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--ui-text-subtitle); }
+.ui-tag--xs { height: 24px; padding: 0 6px; gap: 4px; border-radius: var(--ui-radius-2xl); font-size: 12px; line-height: 18px; }
+.ui-tag--sm { height: 28px; padding: 2px 6px; gap: 4px; border-radius: var(--ui-radius-2xl); font-size: 12px; line-height: 18px; }
+.ui-tag--md { height: 36px; padding: 6px 12px; gap: 6px; border-radius: var(--ui-radius-3xl); font-size: 16px; line-height: 24px; }
+.ui-tag--lg { height: 40px; padding: 6px 12px; gap: 8px; border-radius: var(--ui-radius-3xl); font-size: 16px; line-height: 24px; }
+.ui-tag--outline { background: transparent; }
+.ui-tag--pill { border-radius: 9999px; }
+.ui-tag--disabled { opacity: 0.5; }
+.ui-tag:hover,
+.ui-tag[data-state="hover"] { border-color: var(--ui-border-hover); }

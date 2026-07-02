@@ -1,0 +1,18 @@
+/* Status — UI Astra "Status" (1865:56197).
+   Dot xs5/sm8/md12/Xl16 (radius full). Online→Success, Offline→Disable,
+   Away→Warning, DND→Error, Verified→Blue/500. */
+.ui-status { display: inline-flex; align-items: center; gap: var(--ui-space-8); font-family: var(--ui-font-family); }
+.ui-status__dot { display: inline-block; border-radius: 9999px; flex-shrink: 0; }
+.ui-status--xs .ui-status__dot { width: 5px; height: 5px; }
+.ui-status--sm .ui-status__dot { width: 8px; height: 8px; }
+.ui-status--md .ui-status__dot { width: 12px; height: 12px; }
+.ui-status--xl .ui-status__dot { width: 16px; height: 16px; }
+
+.ui-status__dot--online   { background: var(--ui-success-surface-default); }
+.ui-status__dot--offline  { background: var(--ui-text-disable); }
+.ui-status__dot--away      { background: var(--ui-warning-surface-default); }
+.ui-status__dot--dnd       { background: var(--ui-error-surface-default); }
+.ui-status__dot--verified  { background: var(--ui-info-surface-default); border-radius: 30%; }
+.ui-status__dot--border { box-shadow: 0 0 0 1px var(--ui-surface-negative); }
+
+.ui-status__label { font: 500 14px/22px var(--ui-font-family); color: var(--ui-text-title); }

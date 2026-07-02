@@ -1,0 +1,24 @@
+/* Calendar — UI Astra "Calendar" + "Days" (4288:36776 / 4251:23163). */
+.ui-calendar {
+  display: inline-flex; flex-direction: column; gap: 8px; box-sizing: border-box;
+  padding: 16px; border-radius: var(--ui-radius-3xl);
+  background: var(--ui-surface-negative); border: 1px solid var(--ui-border-default);
+  font-family: var(--ui-font-family); width: 296px;
+}
+.ui-calendar__header { display: flex; align-items: center; justify-content: space-between; }
+.ui-calendar__title { font: 500 16px/24px var(--ui-font-family); color: var(--ui-text-title); }
+.ui-calendar__nav { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: var(--ui-radius-lg); background: none; border: none; cursor: pointer; color: var(--ui-text-subtitle); }
+.ui-calendar__nav:hover { background: var(--ui-surface-default); }
+.ui-calendar__weekdays, .ui-calendar__grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; }
+.ui-calendar__weekday { display: flex; align-items: center; justify-content: center; height: 28px; color: var(--ui-text-caption); font: 500 12px/18px var(--ui-font-family); }
+.ui-day {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border-radius: 9999px; cursor: pointer;
+  background: none; border: none; color: var(--ui-text-title);
+  font: 400 14px/22px var(--ui-font-family); transition: background-color 120ms ease, color 120ms ease;
+}
+.ui-day--default:hover, .ui-day--hover { background: var(--ui-surface-default); }
+.ui-day--selected { background: var(--ui-primary-surface-default); color: var(--ui-white); }
+.ui-day--focused { box-shadow: inset 0 0 0 1.5px var(--ui-primary-surface-default); }
+.ui-day--disabled { color: var(--ui-text-disable); cursor: not-allowed; }
+.ui-day--outside { color: var(--ui-text-caption); }

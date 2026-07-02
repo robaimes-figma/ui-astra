@@ -1,0 +1,15 @@
+/* Table — UI Astra "Column title" / "Table items" / "Table columns". */
+.ui-table { width: 100%; border-collapse: collapse; font-family: var(--ui-font-family); background: var(--ui-surface-negative); }
+.ui-table__head { border-bottom: 1px solid var(--ui-border-default); }
+.ui-table__col { text-align: left; padding: 0; }
+.ui-table__colbtn {
+  display: inline-flex; align-items: center; gap: 6px; width: 100%; cursor: default;
+  background: none; border: none; padding: 12px 16px; text-align: left;
+  color: var(--ui-text-subtitle); font: 500 14px/22px var(--ui-font-family);
+}
+.ui-table__col--sortable .ui-table__colbtn { cursor: pointer; }
+.ui-table__row { border-bottom: 1px solid var(--ui-border-default); }
+.ui-table__row:hover { background: var(--ui-surface-bg-2); }
+.ui-table__cell { padding: 12px 16px; color: var(--ui-text-body); font: 400 14px/22px var(--ui-font-family); vertical-align: middle; }
+.ui-table--sm .ui-table__cell, .ui-table--sm .ui-table__colbtn { padding: 8px 12px; font-size: 12px; }
+.ui-table--lg .ui-table__cell, .ui-table--lg .ui-table__colbtn { padding: 16px 20px; font-size: 16px; }

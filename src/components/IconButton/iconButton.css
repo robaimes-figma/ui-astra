@@ -1,0 +1,97 @@
+/* IconButton — UI Astra "Icon button". Square; shares Button's type/size language.
+   Note: color + size ramp mirror the Button component (same Figma variant axes:
+   Type / State / Size / Sharp / Pill). */
+.ui-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0;
+  border: 1.5px solid transparent;
+  border-radius: var(--ui-corner-3xl);
+  cursor: pointer;
+  overflow: hidden;
+  transition: background-color 120ms ease, border-color 120ms ease,
+    box-shadow 120ms ease, color 120ms ease;
+  appearance: none;
+}
+
+.ui-icon-btn__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Sizes (square) */
+.ui-icon-btn--xs { width: 40px; height: 40px; border-radius: var(--ui-corner-3xl); }
+.ui-icon-btn--sm { width: 48px; height: 48px; border-radius: var(--ui-corner-3xl); }
+.ui-icon-btn--md { width: 56px; height: 56px; border-radius: var(--ui-corner-3xl); }
+.ui-icon-btn--lg { width: 64px; height: 64px; border-radius: var(--ui-corner-4xl); }
+.ui-icon-btn--xl { width: 72px; height: 72px; border-radius: var(--ui-corner-5xl); }
+
+.ui-icon-btn--sharp { border-radius: 0; }
+.ui-icon-btn--pill  { border-radius: var(--ui-corner-full); }
+
+/* Types */
+.ui-icon-btn--primary {
+  background: var(--ui-button-surface-default);
+  border-color: var(--ui-button-border-default);
+  color: var(--ui-text-on-solid);
+}
+.ui-icon-btn--primary:hover,
+.ui-icon-btn--primary[data-state="hover"] { background: var(--ui-button-surface-hover); }
+
+.ui-icon-btn--secondary {
+  background: var(--ui-surface-default);
+  border-color: var(--ui-border-default);
+  color: var(--ui-text-body);
+}
+.ui-icon-btn--secondary:hover,
+.ui-icon-btn--secondary[data-state="hover"] {
+  background: var(--ui-surface-hover);
+  border-color: var(--ui-border-hover);
+}
+
+.ui-icon-btn--tertiary {
+  background: transparent;
+  border-color: var(--ui-border-default);
+  color: var(--ui-text-body);
+}
+.ui-icon-btn--tertiary:hover,
+.ui-icon-btn--tertiary[data-state="hover"] {
+  background: var(--ui-surface-default);
+  border-color: var(--ui-border-hover);
+}
+
+.ui-icon-btn--ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--ui-text-body);
+}
+.ui-icon-btn--ghost:hover,
+.ui-icon-btn--ghost[data-state="hover"] { background: var(--ui-surface-default); }
+
+.ui-icon-btn--danger {
+  background: var(--ui-error-surface-default);
+  border-color: var(--ui-error-border-default);
+  color: var(--ui-color-white);
+}
+.ui-icon-btn--danger:hover,
+.ui-icon-btn--danger[data-state="hover"] {
+  background: var(--ui-error-surface-strong);
+  border-color: var(--ui-error-border-hover);
+}
+
+/* States */
+.ui-icon-btn:focus-visible,
+.ui-icon-btn[data-state="focused"] {
+  outline: none;
+  box-shadow: var(--ui-focus-ring);
+}
+.ui-icon-btn:disabled,
+.ui-icon-btn[data-state="disable"],
+.ui-icon-btn[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
