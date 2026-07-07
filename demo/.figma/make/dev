@@ -1,0 +1,5 @@
+#!/bin/bash
+set -e
+
+echo "Starting Vite dev server on port ${PORT:-5173}..."
+exec npx vite --no-open

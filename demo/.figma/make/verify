@@ -1,0 +1,21 @@
+#!/bin/bash
+set -e
+
+URL="${FIGMA_MAKE_URL:-http://localhost:5173}"
+MAX_WAIT=60
+INTERVAL=2
+ELAPSED=0
+
+echo "Waiting for dev server at $URL ..."
+
+while [ $ELAPSED -lt $MAX_WAIT ]; do
+  if curl -sf "$URL" >/dev/null 2>&1; then
+    echo "Dev server is live at $URL"
+    exit 0
+  fi
+  sleep $INTERVAL
+  ELAPSED=$((ELAPSED + INTERVAL))
+done
+
+echo "Error: Dev server did not respond within ${MAX_WAIT}s"
+exit 1

@@ -1,0 +1,463 @@
+/* Demo-only chrome. Built entirely from UI Astra tokens so the app frame
+   re-themes with the library (light/dark, accent, radius). The design system
+   has no Sidebar/Modal yet, so those are composed here from primitives. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--ui-font-family);
+  color: var(--ui-text-body);
+  background: var(--ui-surface-bg-1);
+}
+
+/* ---- App layout ---------------------------------------------------------- */
+
+.app {
+  display: grid;
+  grid-template-columns: 248px 1fr;
+  grid-template-rows: 100%;
+  height: 100%;
+}
+
+/* ---- Sidebar ------------------------------------------------------------- */
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-4);
+  padding: var(--ui-space-16);
+  background: var(--ui-surface-bg-2);
+  border-right: 1px solid var(--ui-border-default);
+  overflow-y: auto;
+}
+
+.sidebar__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-8);
+  padding: var(--ui-space-8) var(--ui-space-8) var(--ui-space-16);
+}
+
+.sidebar__logo {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--ui-radius-lg);
+  background: var(--ui-primary-surface-default);
+  color: var(--ui-text-on-solid);
+}
+
+.sidebar__wordmark {
+  font-weight: var(--ui-font-weight-bold);
+  font-size: 16px;
+  color: var(--ui-text-title);
+}
+
+.sidebar__section {
+  margin: var(--ui-space-12) var(--ui-space-8) var(--ui-space-4);
+  font-size: 11px;
+  font-weight: var(--ui-font-weight-medium);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ui-text-caption);
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-12);
+  width: 100%;
+  padding: var(--ui-space-8) var(--ui-space-12);
+  border: none;
+  border-radius: var(--ui-radius-lg);
+  background: transparent;
+  color: var(--ui-text-body);
+  font: inherit;
+  font-size: 14px;
+  font-weight: var(--ui-font-weight-medium);
+  text-align: left;
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  background: var(--ui-surface-hover);
+  color: var(--ui-text-title);
+}
+
+.nav-item--active {
+  background: var(--ui-primary-surface-default-subtle);
+  color: var(--ui-primary-text-link-lable);
+}
+
+.nav-item__badge {
+  margin-left: auto;
+}
+
+.sidebar__spacer {
+  flex: 1;
+}
+
+.sidebar__user {
+  padding-top: var(--ui-space-12);
+  border-top: 1px solid var(--ui-border-default);
+}
+
+/* ---- Main column --------------------------------------------------------- */
+
+.main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow-y: auto;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-16);
+  padding: var(--ui-space-16) var(--ui-space-32);
+  background: color-mix(in srgb, var(--ui-surface-bg-1) 88%, transparent);
+  backdrop-filter: blur(var(--ui-blur-sm));
+  border-bottom: 1px solid var(--ui-border-default);
+}
+
+.topbar__search {
+  width: min(420px, 40vw);
+}
+
+.topbar__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-8);
+  margin-left: auto;
+}
+
+.content {
+  padding: var(--ui-space-32);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-24);
+}
+
+.page-head {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--ui-space-16);
+}
+
+.page-head__title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: var(--ui-font-weight-bold);
+  color: var(--ui-text-title);
+}
+
+.page-head__sub {
+  margin: var(--ui-space-4) 0 0;
+  color: var(--ui-text-caption);
+  font-size: 14px;
+}
+
+.page-head__actions {
+  display: flex;
+  gap: var(--ui-space-8);
+  margin-left: auto;
+}
+
+/* ---- Stat cards ---------------------------------------------------------- */
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--ui-space-16);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-8);
+}
+
+.stat__label {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-8);
+  color: var(--ui-text-caption);
+  font-size: 13px;
+  font-weight: var(--ui-font-weight-medium);
+}
+
+.stat__value {
+  font-size: 28px;
+  font-weight: var(--ui-font-weight-bold);
+  color: var(--ui-text-title);
+  line-height: 1;
+}
+
+.stat__delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 12px;
+  font-weight: var(--ui-font-weight-medium);
+}
+
+.stat__delta--up {
+  color: var(--ui-success-text-link-lable);
+}
+
+.stat__delta--down {
+  color: var(--ui-error-text-link-lable);
+}
+
+/* ---- Generic panels ------------------------------------------------------ */
+
+.panel {
+  background: var(--ui-surface-negative);
+  border: 1px solid var(--ui-border-default);
+  border-radius: var(--ui-radius-2xl);
+  overflow: hidden;
+}
+
+.panel__head {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-12);
+  padding: var(--ui-space-16) var(--ui-space-20);
+  border-bottom: 1px solid var(--ui-border-default);
+}
+
+.panel__title {
+  font-size: 15px;
+  font-weight: var(--ui-font-weight-bold);
+  color: var(--ui-text-title);
+}
+
+.panel__body {
+  padding: var(--ui-space-20);
+}
+
+.panel__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--ui-space-12) var(--ui-space-20);
+  border-top: 1px solid var(--ui-border-default);
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--ui-space-24);
+  align-items: start;
+}
+
+/* ---- Table helpers ------------------------------------------------------- */
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--ui-space-12);
+  flex-wrap: wrap;
+}
+
+.toolbar__grow {
+  flex: 1;
+}
+
+.cell-strong {
+  font-weight: var(--ui-font-weight-medium);
+  color: var(--ui-text-title);
+}
+
+.muted {
+  color: var(--ui-text-caption);
+  font-size: 13px;
+}
+
+.row-actions {
+  display: flex;
+  gap: var(--ui-space-4);
+  justify-content: flex-end;
+}
+
+/* ---- Activity feed ------------------------------------------------------- */
+
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-16);
+}
+
+.feed__item {
+  display: flex;
+  gap: var(--ui-space-12);
+}
+
+.feed__text {
+  font-size: 13px;
+  color: var(--ui-text-body);
+}
+
+.feed__text b {
+  color: var(--ui-text-title);
+  font-weight: var(--ui-font-weight-medium);
+}
+
+.feed__time {
+  color: var(--ui-text-caption);
+  font-size: 12px;
+}
+
+/* ---- Team grid ----------------------------------------------------------- */
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--ui-space-16);
+}
+
+.member {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-12);
+}
+
+.member__meta {
+  display: flex;
+  gap: var(--ui-space-16);
+  color: var(--ui-text-caption);
+  font-size: 12px;
+}
+
+/* ---- Command palette (composed — no Modal in the system yet) ------------- */
+
+.palette__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 12vh;
+  background: rgba(16, 18, 20, 0.45);
+  backdrop-filter: blur(var(--ui-blur-xs));
+}
+
+.palette {
+  width: min(560px, 92vw);
+  background: var(--ui-surface-negative);
+  border: 1px solid var(--ui-border-default);
+  border-radius: var(--ui-radius-2xl);
+  box-shadow: var(--ui-shadow-xxl);
+  overflow: hidden;
+}
+
+.palette__search {
+  padding: var(--ui-space-12);
+  border-bottom: 1px solid var(--ui-border-default);
+}
+
+.palette__list {
+  max-height: 52vh;
+  overflow-y: auto;
+  padding: var(--ui-space-8);
+}
+
+.palette__empty {
+  padding: var(--ui-space-24);
+  text-align: center;
+  color: var(--ui-text-caption);
+  font-size: 14px;
+}
+
+/* ---- Modal (New project, etc.) ------------------------------------------ */
+
+.modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(16, 18, 20, 0.45);
+  backdrop-filter: blur(var(--ui-blur-xs));
+}
+
+.modal {
+  width: min(520px, 92vw);
+  background: var(--ui-surface-negative);
+  border: 1px solid var(--ui-border-default);
+  border-radius: var(--ui-radius-2xl);
+  box-shadow: var(--ui-shadow-xxl);
+  display: flex;
+  flex-direction: column;
+  animation: modal-in 0.18s ease-out;
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translateY(6px);
+  }
+}
+
+.modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--ui-space-20) var(--ui-space-24) var(--ui-space-12);
+}
+
+.modal__title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: var(--ui-font-weight-bold);
+  color: var(--ui-text-title);
+}
+
+.modal__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-16);
+  padding: var(--ui-space-4) var(--ui-space-24) var(--ui-space-20);
+}
+
+.modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--ui-space-8);
+  padding: var(--ui-space-16) var(--ui-space-24);
+  border-top: 1px solid var(--ui-border-default);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-space-4);
+}
+
+.form-label {
+  font-size: 13px;
+  font-weight: var(--ui-font-weight-medium);
+  color: var(--ui-text-body);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--ui-space-16);
+}
